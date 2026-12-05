@@ -5,9 +5,18 @@ OutRun 2006
 Zero Gunner 2
 Batman Returns
 Final Fight III
+batmanru
+ffight3u
+snes_batmanru
+snes_ffight3u
 
-_SuperNintendo:Final Fight III (USA)
-_SuperNintendo:Batman Returns (USA)
+_Super Nintendo:Final Fight III
+_Super Nintendo:Final Fight III (USA)
+_Super Nintendo:Batman Returns
+_Super Nintendo:Batman Returns (USA)
+_Dreamcast:Crazy Taxi
 _Dreamcast:Crazy Taxi (USA)
+_Dreamcast:Ikaruga
 _Dreamcast:Ikaruga (USA)
+_Dreamcast:Zero Gunner 2
 _Dreamcast:Zero Gunner 2 (USA)
