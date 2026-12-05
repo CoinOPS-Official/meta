@@ -11,6 +11,6 @@ robocop
 raiden
 pbobble
 paperboy
-mslug2
+mslug2t
 ladybug
 krull
