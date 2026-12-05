@@ -1,15 +1,13 @@
-Border Down
-genesis_sor2u
-genesis_shinobi3u
-snes_pockyu
-Under Defeat
+After Burner Climax
+Crazy Taxi
+Ikaruga
+OutRun 2006
+Zero Gunner 2
+Batman Returns
+Final Fight III
 
-Streets Of Rage II
-Shinobi III
-Pocky Rocky I
-
-_Genesis:Streets Of Rage II
-_Genesis:Shinobi III
-_Dreamcast:Border Down
-_Dreamcast:Under Defeat
-_Super Nintendo:Pocky Rocky I
+_SuperNintendo:Final Fight III (USA)
+_SuperNintendo:Batman Returns (USA)
+_Dreamcast:Crazy Taxi (USA)
+_Dreamcast:Ikaruga (USA)
+_Dreamcast:Zero Gunner 2 (USA)
