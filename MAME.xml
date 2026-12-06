@@ -19384,6 +19384,15 @@
 		<year>1992</year>
 		<players>1</players>
 	</game>
+	<game name="snes_batmanrnu" image="'">
+		<description>Batman Returns</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid></iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1992</year>
+		<players>1</players>
+	</game>
 	<game name="Biker Mice from Mars" image="'">
 		<description>Biker Mice from Mars</description>
 		<manufacturer>Nintendo</manufacturer>
@@ -19394,6 +19403,15 @@
 		<players>1</players>
 	</game>
 	<game name="Biker Mice from Mars (USA)" image="'">
+		<description>Biker Mice from Mars</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid>82145,82146,82147,82148,82149,82150</iscoredid>
+		<iscoredtype>timeascending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1994</year>
+		<players>1</players>
+	</game>
+	<game name="snes_bikermicu" image="'">
 		<description>Biker Mice from Mars</description>
 		<manufacturer>Nintendo</manufacturer>
 		<iscoredid>82145,82146,82147,82148,82149,82150</iscoredid>
@@ -19420,7 +19438,25 @@
 		<year>1994</year>
 		<players>1</players>
 	</game>
+	<game name="snes_deathretu1" image="'">
+		<description>Death and Return of Superman</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid>82132</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1994</year>
+		<players>1</players>
+	</game>
 	<game name="Donkey Kong Country III" image="'">
+		<description>Donkey Kong Country III</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid></iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1996</year>
+		<players>2</players>
+	</game>
+	<game name="snes_dkongc3u" image="'">
 		<description>Donkey Kong Country III</description>
 		<manufacturer>Nintendo</manufacturer>
 		<iscoredid></iscoredid>
@@ -19447,6 +19483,15 @@
 		<year>1994</year>
 		<players>2</players>
 	</game>
+	<game name="snes_ghoulptru" image="'">
+		<description>Ghoul Patrol</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid>82135</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1994</year>
+		<players>2</players>
+	</game>
 	<game name="Goof Troop" image="'">
 		<description>Goof Troop</description>
 		<manufacturer>Nintendo</manufacturer>
@@ -19465,7 +19510,25 @@
 		<year>1993</year>
 		<players>2</players>
 	</game>
+	<game name="snes_gooftropu" image="'">
+		<description>Goof Troop</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid></iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1993</year>
+		<players>2</players>
+	</game>
 	<game name="Great Circus Mystery" image="'">
+		<description>Great Circus Mystery</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid></iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1994</year>
+		<players>1</players>
+	</game>
+	<game name="snes_mickeycmu" image="'">
 		<description>Great Circus Mystery</description>
 		<manufacturer>Nintendo</manufacturer>
 		<iscoredid></iscoredid>
@@ -19492,7 +19555,25 @@
 		<year>1993</year>
 		<players>1</players>
 	</game>
+	<game name="snes_jungleu" image="'">
+		<description>Jungle Book</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid>82140</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1993</year>
+		<players>1</players>
+	</game>
 	<game name="Kirby Super Star" image="'">
+		<description>Kirby Super Star</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid></iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1996</year>
+		<players>1</players>
+	</game>
+	<game name="snes_kirbyss" image="'">
 		<description>Kirby Super Star</description>
 		<manufacturer>Nintendo</manufacturer>
 		<iscoredid></iscoredid>
@@ -19510,7 +19591,25 @@
 		<year>1991</year>
 		<players>1</players>
 	</game>
+	<game name="snes_mystninju" image="'">
+		<description>Legend of the Mystical Ninja</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid></iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1991</year>
+		<players>1</players>
+	</game>
 	<game name="Lost Vikings" image="'">
+		<description>Lost Vikings</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid></iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1993</year>
+		<players>1</players>
+	</game>
+	<game name="snes_lostviku" image="'">
 		<description>Lost Vikings</description>
 		<manufacturer>Nintendo</manufacturer>
 		<iscoredid></iscoredid>
@@ -19537,6 +19636,15 @@
 		<year>1992</year>
 		<players>1</players>
 	</game>
+	<game name="snes_mickeymqu" image="'">
+		<description>Magical Quest 1</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid>82142</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1992</year>
+		<players>1</players>
+	</game>
 	<game name="Magical Quest 3" image="'">
 		<description>Magical Quest 3</description>
 		<manufacturer>Nintendo</manufacturer>
@@ -19547,6 +19655,15 @@
 		<players>2</players>
 	</game>
 	<game name="Magical Quest Z - Magical Adventure 3 (Japan)" image="'">
+		<description>Magical Quest 3</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid>82143</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1995</year>
+		<players>2</players>
+	</game>
+	<game name="snes_mickeym3" image="'">
 		<description>Magical Quest 3</description>
 		<manufacturer>Nintendo</manufacturer>
 		<iscoredid>82143</iscoredid>
@@ -19573,6 +19690,15 @@
 		<year>1995</year>
 		<players>1</players>
 	</game>
+	<game name="snes_mauimallu" image="'">
+		<description>Maui Mallard</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid>82136</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1995</year>
+		<players>1</players>
+	</game>
 	<game name="Mega Man X3" image="'">
 		<description>Mega Man X3</description>
 		<manufacturer>Nintendo</manufacturer>
@@ -19582,7 +19708,25 @@
 		<year>1995</year>
 		<players>1</players>
 	</game>
+	<game name="snes_megamnx3u" image="'">
+		<description>Mega Man X3</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid></iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1995</year>
+		<players>1</players>
+	</game>
 	<game name="Rock N Roll Racing" image="'">
+		<description>Rock N Roll Racing</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid></iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1993</year>
+		<players>1</players>
+	</game>
+	<game name="snes_rnrracinu" image="'">
 		<description>Rock N Roll Racing</description>
 		<manufacturer>Nintendo</manufacturer>
 		<iscoredid></iscoredid>
@@ -19609,7 +19753,25 @@
 		<year>1994</year>
 		<players>1</players>
 	</game>
+	<game name="snes_sparkstru" image="'">
+		<description>Sparkster</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid>82137</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1994</year>
+		<players>1</players>
+	</game>
 	<game name="Super Double Dragon" image="'">
+		<description>Super Double Dragon</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid></iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1992</year>
+		<players>2</players>
+	</game>
+	<game name="snes_sddragonu" image="'">
 		<description>Super Double Dragon</description>
 		<manufacturer>Nintendo</manufacturer>
 		<iscoredid></iscoredid>
@@ -19636,6 +19798,15 @@
 		<year>1993</year>
 		<players>1</players>
 	</game>
+	<game name="snes_sturricu" image="'">
+		<description>Super Turrican 1</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid>82122,82126,82127</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1993</year>
+		<players>1</players>
+	</game>
 	<game name="Super Turrican 2" image="'">
 		<description>Super Turrican 2</description>
 		<manufacturer>Nintendo</manufacturer>
@@ -19654,6 +19825,15 @@
 		<year>1995</year>
 		<players>1</players>
 	</game>
+	<game name="snes_sturric2u" image="'">
+		<description>Super Turrican 2</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid>82123,82128,82129</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1995</year>
+		<players>1</players>
+	</game>
 	<game name="Tetris Dr Mario" image="'">
 		<description>Tetris Dr Mario</description>
 		<manufacturer>Nintendo</manufacturer>
@@ -19664,6 +19844,15 @@
 		<players>1</players>
 	</game>
 	<game name="Tetris Dr Mario (USA)" image="'">
+		<description>Tetris Dr Mario</description>
+		<manufacturer>Nintendo</manufacturer>
+		<iscoredid>82454,82456,82457,82458,82459</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1994</year>
+		<players>1</players>
+	</game>
+	<game name="snes_tetrisdru" image="'">
 		<description>Tetris Dr Mario</description>
 		<manufacturer>Nintendo</manufacturer>
 		<iscoredid>82454,82456,82457,82458,82459</iscoredid>
