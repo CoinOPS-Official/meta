@@ -25905,6 +25905,8 @@
 		<players>2</players>
 		<ctrltype>8  way</ctrltype>
 		<buttons>2</buttons>
+		<iscoredid>114620</iscoredid>
+		<iscoredtype>descending</iscoredtype>
 		<manufacturer>Konami</manufacturer>
 	</game>
 	<game name="sfz3mix">
@@ -25929,6 +25931,8 @@
 		<players>2</players>
 		<ctrltype>8  way</ctrltype>
 		<buttons>2</buttons>
+		<iscoredid>114619</iscoredid>
+		<iscoredtype>descending</iscoredtype>
 		<manufacturer>Toaplan / Taito America (Romstar license)</manufacturer>
 	</game>
 	<game name="ssriders">
