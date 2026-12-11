@@ -19369,7 +19369,7 @@
 	<game name="Batman Returns" image="'">
 		<description>Batman Returns</description>
 		<manufacturer>Nintendo</manufacturer>
-		<iscoredid></iscoredid>
+		<iscoredid>114733</iscoredid>
 		<iscoredtype>descending</iscoredtype>
 		<ctrltype>8  way</ctrltype>
 		<year>1992</year>
@@ -19378,7 +19378,7 @@
 	<game name="Batman Returns (USA)" image="'">
 		<description>Batman Returns</description>
 		<manufacturer>Nintendo</manufacturer>
-		<iscoredid></iscoredid>
+		<iscoredid>114733</iscoredid>
 		<iscoredtype>descending</iscoredtype>
 		<ctrltype>8  way</ctrltype>
 		<year>1992</year>
@@ -19387,7 +19387,7 @@
 	<game name="snes_batmanrnu" image="'">
 		<description>Batman Returns</description>
 		<manufacturer>Nintendo</manufacturer>
-		<iscoredid></iscoredid>
+		<iscoredid>114733</iscoredid>
 		<iscoredtype>descending</iscoredtype>
 		<ctrltype>8  way</ctrltype>
 		<year>1992</year>
