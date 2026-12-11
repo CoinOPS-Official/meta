@@ -4,10 +4,12 @@ Ikaruga
 OutRun 2006
 Zero Gunner 2
 Batman Returns
+Batman Returns (USA)
 Final Fight III
-batmanru
+Final Fight III (USA)
+batmanrnu
 ffight3u
-snes_batmanru
+snes_batmanrnu
 snes_ffight3u
 
 _Super Nintendo:Final Fight III
