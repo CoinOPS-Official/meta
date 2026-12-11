@@ -25249,7 +25249,7 @@
 	<game name="snes_batmanrnu" image="'">
 		<description>Batman Returns</description>
 		<manufacturer>Nintendo</manufacturer>
-		<iscoredid/>
+		<iscoredid>114733</iscoredid>
 		<iscoredtype>descending</iscoredtype>
 		<ctrltype>8  way</ctrltype>
 		<buttons>6</buttons>
