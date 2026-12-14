@@ -25873,6 +25873,8 @@
 		<players>2</players>
 		<ctrltype>trackball</ctrltype>
 		<buttons>1</buttons>
+		<iscoredid>31818</iscoredid>
+		<iscoredtype>descending</iscoredtype>
 		<manufacturer>Atari</manufacturer>
 	</game>
 	<game name="cotton2e">
@@ -25881,6 +25883,8 @@
 		<players>4</players>
 		<ctrltype>8  way</ctrltype>
 		<buttons>4</buttons>
+		<iscoredid>32370</iscoredid>
+		<iscoredtype>descending</iscoredtype>
 		<manufacturer>Success / zanac</manufacturer>
 	</game>
 	<game name="gatedoom">
@@ -25889,6 +25893,8 @@
 		<players>2</players>
 		<ctrltype>8  way</ctrltype>
 		<buttons>2</buttons>
+		<iscoredid>32503</iscoredid>
+		<iscoredtype>descending</iscoredtype>
 		<manufacturer>Data East Corporation</manufacturer>
 	</game>
 	<game name="mariog">
@@ -25897,6 +25903,8 @@
 		<players>2</players>
 		<ctrltype>2  way</ctrltype>
 		<buttons>1</buttons>
+		<iscoredid>32107</iscoredid>
+		<iscoredtype>descending</iscoredtype>
 		<manufacturer>Nintendo of America</manufacturer>
 	</game>
 	<game name="rushatck">
@@ -25941,6 +25949,8 @@
 		<players>4</players>
 		<ctrltype>8  way</ctrltype>
 		<buttons>2</buttons>
+		<iscoredid>32202</iscoredid>
+		<iscoredtype>moneydescending</iscoredtype>
 		<manufacturer>Konami</manufacturer>
 	</game>
 	<game name="tmnt">
@@ -25949,6 +25959,8 @@
 		<players>4</players>
 		<ctrltype>8  way</ctrltype>
 		<buttons>2</buttons>
+		<iscoredid>32218</iscoredid>
+		<iscoredtype>descending</iscoredtype>
 		<manufacturer>Konami</manufacturer>
 	</game>
 	<game name="tmnt2">
@@ -25957,6 +25969,8 @@
 		<players>4</players>
 		<ctrltype>8  way</ctrltype>
 		<buttons>2</buttons>
+		<iscoredid>32219</iscoredid>
+		<iscoredtype>descending</iscoredtype>
 		<manufacturer>Konami</manufacturer>
 	</game>
 	<game name="Vectorman (USA, Europe)">
