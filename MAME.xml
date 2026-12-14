@@ -19474,15 +19474,6 @@
 		<year>1994</year>
 		<players>1</players>
 	</game>
-	<game name="snes_mickeycmu" image="'">
-		<description>Great Circus Mystery</description>
-		<manufacturer>Nintendo</manufacturer>
-		<iscoredid></iscoredid>
-		<iscoredtype>descending</iscoredtype>
-		<ctrltype>8  way</ctrltype>
-		<year>1994</year>
-		<players>1</players>
-	</game>
 	<game name="Jungle Book" image="'">
 		<description>Jungle Book</description>
 		<manufacturer>Nintendo</manufacturer>
@@ -19511,15 +19502,6 @@
 		<players>1</players>
 	</game>
 	<game name="Legend of the Mystical Ninja" image="'">
-		<description>Legend of the Mystical Ninja</description>
-		<manufacturer>Nintendo</manufacturer>
-		<iscoredid></iscoredid>
-		<iscoredtype>descending</iscoredtype>
-		<ctrltype>8  way</ctrltype>
-		<year>1991</year>
-		<players>1</players>
-	</game>
-	<game name="snes_mystninju" image="'">
 		<description>Legend of the Mystical Ninja</description>
 		<manufacturer>Nintendo</manufacturer>
 		<iscoredid></iscoredid>
