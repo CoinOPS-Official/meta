@@ -3166,7 +3166,7 @@
 		<ctrltype>4  way</ctrltype>
 		<buttons>3</buttons>
 		<manufacturer>Atari</manufacturer>
-		<iscoredid>101544</iscoredid>
+		<iscoredid>101544,114870,114869,114871</iscoredid>
 		<iscoredtype>descending</iscoredtype>
 	</game>
 	<game name="spacefb">
