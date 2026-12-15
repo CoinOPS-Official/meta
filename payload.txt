@@ -1,0 +1,19 @@
+# ArcadeGOTM Playlist update
+url=https://raw.githubusercontent.com/CoinOPS-Official/meta/refs/heads/main/ArcadesGOTM.txt
+local=collections/Arcade/playlists/ArcadesGOTM.txt
+
+# ConsoleGOTM Playlist update
+url=https://raw.githubusercontent.com/CoinOPS-Official/meta/refs/heads/main/ConsoleGOTM.txt
+local=collections/Arcade/playlists/ConsoleGOTM.txt
+
+# Local high scores definitions update
+url=https://raw.githubusercontent.com/CoinOPS-Official/meta/refs/heads/main/hi2txt.zip
+local=hi2txt/hi2txt.zip
+
+# Local high scores default high score tables update
+url=https://raw.githubusercontent.com/CoinOPS-Official/meta/refs/heads/main/hi2txt_defaults.zip
+local=hi2txt/hi2txt_defaults.zip
+
+# Payload update
+url=https://raw.githubusercontent.com/CoinOPS-Official/meta/refs/heads/main/payload.txt
+local=payload.txt
