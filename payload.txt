@@ -14,6 +14,10 @@ local=hi2txt/hi2txt.zip
 url=https://raw.githubusercontent.com/CoinOPS-Official/meta/refs/heads/main/hi2txt_defaults.zip
 local=hi2txt/hi2txt_defaults.zip
 
+# Local high scores hiscore.dat file
+url=https://raw.githubusercontent.com/CoinOPS-Official/meta/refs/heads/main/hiscore.dat
+local=emulators/mame/plugins/hiscore/hiscore.dat
+
 # Payload update
 url=https://raw.githubusercontent.com/CoinOPS-Official/meta/refs/heads/main/payload.txt
 local=payload.txt
