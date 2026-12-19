@@ -19072,6 +19072,7 @@ rackemup:
 @:maincpu,program,10a2,50,20,00
 
 ;Gauntlet 2 (Atari) (2-Player) by Pipmick & inigomontoya @ CoinOPS
+gaunt2:
 gaunt22p:
 gaunt2p:
 @:maincpu,program,904010,2,00,07
