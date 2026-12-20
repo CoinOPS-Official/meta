@@ -2506,6 +2506,7 @@ cerberus:
 
 ;(danger zone)
 dangerz:
+dangerz0:
 @:slave,program,e908,12e,52,14
 
 
@@ -6752,6 +6753,11 @@ combatscj:
 combatsct:
 @:maincpu,program,1320,46,02,07
 @:maincpu,program,826,3,00,10
+
+;@s:dataeast/compgolf.cpp
+compgolf:
+compgolfo:
+@:maincpu,program,0300,90,f6,19
 
 
 ;@s:konami/contra.cpp
