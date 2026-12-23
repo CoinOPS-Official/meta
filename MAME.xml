@@ -12155,6 +12155,24 @@
 		<players>2</players>
 		<buttons>3</buttons>
 	</game>
+	<game name="genesis_sor" image="'">
+		<description>Streets Of Rage I</description>
+		<manufacturer>Genesis</manufacturer>
+		<iscoredid>55536,55537,55538,55539</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<year>1991</year>
+		<players>2</players>
+		<buttons>3</buttons>
+	</game>
+		<game name="genesis_sora" image="'">
+		<description>Streets Of Rage I</description>
+		<manufacturer>Genesis</manufacturer>
+		<iscoredid>55536,55537,55538,55539</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<year>1991</year>
+		<players>2</players>
+		<buttons>3</buttons>
+	</game>
 	<game name="Streets Of Rage II" image="'">
 		<description>Streets Of Rage II</description>
 		<manufacturer>Genesis</manufacturer>
