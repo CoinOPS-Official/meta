@@ -2506,7 +2506,6 @@ cerberus:
 
 ;(danger zone)
 dangerz:
-dangerz0:
 @:slave,program,e908,12e,52,14
 
 
@@ -6753,11 +6752,6 @@ combatscj:
 combatsct:
 @:maincpu,program,1320,46,02,07
 @:maincpu,program,826,3,00,10
-
-;@s:dataeast/compgolf.cpp
-compgolf:
-compgolfo:
-@:maincpu,program,0300,90,f6,19
 
 
 ;@s:konami/contra.cpp
@@ -12412,6 +12406,19 @@ megadriv,sspin:
 
 genesis,tf3:
 @:maincpu,program,fff2ac,4,00,90
+
+;Thunder Force IV / Lightening Force (Megadrive/Genesis) by Pipmick @ CoinOPS
+megadriv,tf4:	; Thunder Force IV (Europe), Lightening Force (USA)
+@:maincpu,program,ffe000,50,4e,50
+
+;Klax (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,klax:	; Klax (USA, Europe)
+@:maincpu,program,ff3f0a,8c,00,00
+
+;Toki: Going Ape Spit (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,toki1:	; Toki - Going Ape Spit (USA)
+@:maincpu,program,ff0010,a0,00,00
+
 
 
 ;@s:sega/megadriv_acbl.cpp
@@ -19175,6 +19182,30 @@ c64,uridium:
 ;Streets Of Rage 2 (Genesis/Megadrive) by Pipmick and inigomontoya @ CoinOPS
 genesis,sor2u:	; Streets of Rage 2 (USA)
 @:maincpu,program,fffd30,a0,10,00
+
+;Streets Of Rage (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,sora:	; Streets of Rage (Europe, USA) ~ Bare Knuckle - Ikari no Tekken (Japan)
+@:maincpu,program,ffff4b,78,10,00
+
+;Streets Of Rage 2 (Megadrive PAL) by Pipmick @ CoinOPS
+megadriv,sor2:	; Streets of Rage 2 (Europe)
+@:maincpu,program,fffd30,a0,10,00
+
+;Streets Of Rage 3 (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,sor3u:	; Streets of Rage 3 (USA)
+@:maincpu,program,ffff40,a0,00,00
+
+;Columns (Megadrive PAL) by Pipmick @ CoinOPS
+megadriv,columns:	; Columns (Europe)
+@:maincpu,program,fffa20,90,57,00
+
+;Columns (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,columns:	; Columns (USA, Japan)
+@:maincpu,program,fffa20,90,57,00
+
+;Thunder Force II (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,tf2:	; Thunder Force II (USA, Japan)
+@:maincpu,program,ff9812,2,17,4b
 
 ;Super Punch-Out!! (SNES) by Pipmick & inigomontoya @ CoinOPS
 snes,suppunch:	; Super Punch-Out!! (USA)
