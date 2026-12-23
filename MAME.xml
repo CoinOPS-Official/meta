@@ -24973,18 +24973,6 @@
 		<mamesoftwarelist>megadriv</mamesoftwarelist>
 		<mamesoftware>sonicj</mamesoftware>
 	</game>
-	<game name="genesis_sor" image="'">
-		<description>Streets Of Rage I</description>
-		<manufacturer>Genesis</manufacturer>
-		<iscoredid>55536,55537,55538,55539</iscoredid>
-		<iscoredtype>descending</iscoredtype>
-		<year>1991</year>
-		<players>2</players>
-		<buttons>3</buttons>
-		<mamemachine>genesis</mamemachine>
-		<mamesoftwarelist>megadriv</mamesoftwarelist>
-		<mamesoftware>sor</mamesoftware>
-	</game>
 	<game name="genesis_sor3u" image="'">
 		<description>Streets of Rage III</description>
 		<manufacturer>Genesis</manufacturer>
