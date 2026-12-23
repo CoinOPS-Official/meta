@@ -19726,6 +19726,15 @@
 		<year>1995</year>
 		<players>1</players>
 	</game>
+	<game name="genesis_aliensol" image="'">
+		<description>Alien Soldier</description>
+		<manufacturer>SEGA</manufacturer>
+		<iscoredid>82345,82346</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<year>1995</year>
+		<players>1</players>
+	</game>
 	<game name="Desert Strike" image="'">
 		<description>Desert Strike</description>
 		<manufacturer>SEGA</manufacturer>
