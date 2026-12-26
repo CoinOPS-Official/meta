@@ -12404,12 +12404,79 @@ megadriv,sspin:
 @:maincpu,program,fff8da,1e,ff,c8
 
 
+genesis,sylvestr:
+genesis,sylvestru:
+megadriv,sylvestr:
+megadriv,sylvestru:
+@:maincpu,program,fffe4e,4,00,00
+
+
 genesis,tf3:
 @:maincpu,program,fff2ac,4,00,90
 
 ;Thunder Force IV / Lightening Force (Megadrive/Genesis) by Pipmick @ CoinOPS
 megadriv,tf4:	; Thunder Force IV (Europe), Lightening Force (USA)
 @:maincpu,program,ffe000,50,4e,50
+
+;Target Earth / Assault Suits Leynos (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,trgearth:	; Target Earth (USA)
+megadriv,trgearth:
+@:maincpu,program,fffff8,4,00,00
+
+;Virtua Fighter 2 (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,vf2:	; Virtua Fighter 2
+megadriv,vf2:
+@:maincpu,program,ff0010,90,00,00
+
+;World Heroes (Genesis) by Pipmick @ CoinOPS
+genesis,wh:	; World Heroes (USA)
+@:maincpu,program,ff3e36,78,00,00
+
+;Test Drive II - The Duel (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,td2:	; Test Drive II - The Duel (Europe, USA)
+megadriv,td2:
+@:maincpu,program,ffe8b0,5f,00,00
+
+;Thunder Fox (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,tfox:	; Thunder Fox (USA)
+megadriv,tfox:
+@:maincpu,program,ffa00c,8,00,00
+
+;Grind Stormer (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,grindst:	; Grind Stormer (USA)
+megadriv,grindst:
+@:maincpu,program,ffdd30,80,00,00
+
+;Space Invaders 91 (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,sinv91:	; Space Invaders 91 (USA)
+megadriv,sinv91:
+@:maincpu,program,ff0638,8,00,00
+
+;Whip Rush (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,whiprush:	; Whip Rush (USA)
+megadriv,whiprush:
+@:maincpu,program,fff624,4,00,00
+
+;Elemental Master (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,elemast:	; Elemental Master (USA)
+megadriv,elemast:
+@:maincpu,program,fff2ee,4,00,00
+
+;Virtual Pinball (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,vpinball:	; Virtual Pinball (USA)
+megadriv,vpinball:
+@:maincpu,program,ff6fbf,4,00,00
+
+;Super Hang-On (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,shangon1:	; Super Hang-On (World)
+megadriv,shangon1:
+@:maincpu,program,ff0200,1b2,00,00
+
+;Wolfchild (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,wolfchld:	; Wolfchild (USA)
+megadriv,wolfchld:
+@:maincpu,program,ff05fe,3,00,00
+@:maincpu,program,ff006c,3,00,00
 
 ;Klax (Genesis/Megadrive) by Pipmick @ CoinOPS
 genesis,klax:	; Klax (USA, Europe)
@@ -12418,6 +12485,56 @@ genesis,klax:	; Klax (USA, Europe)
 ;Toki: Going Ape Spit (Genesis/Megadrive) by Pipmick @ CoinOPS
 genesis,toki1:	; Toki - Going Ape Spit (USA)
 @:maincpu,program,ff0010,a0,00,00
+
+;Joe & Mac (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,joemac:	; Joe & Mac (USA)
+@:maincpu,program,ff6f1a,90,00,56
+
+;Lightening Force / Thunder Force IV (Genesis USA) by Pipmick @ CoinOPS
+genesis,lightfor:	; Lightening Force (USA)
+@:maincpu,program,ffe000,50,4d,50
+
+;After Burner II (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,aburner2:	; After Burner II (Europe, USA)
+@:maincpu,program,fffe1e,e0,00,30
+
+megadriv,aburner2:	; After Burner II (Japan)
+@:maincpu,program,fffe1e,e0,00,30
+
+;Devilish / Bad Omen (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,devilish:	; Devilish (USA)
+@:maincpu,program,ffe7c0,14,00,00
+
+megadriv,devilish:	; Devilish (Japan, Europe)
+@:maincpu,program,ffe7c0,14,00,00
+
+;Dragon's Fury (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,dfury:	; Dragon's Fury (Europe, USA)
+@:maincpu,program,fff008,28,27,26
+
+megadriv,dfury:	; Dragon's Fury (Japan)
+@:maincpu,program,fff008,28,27,26
+
+;Dragon's Revenge (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,dragnrev:	; Dragon's Revenge (Europe, USA)
+@:maincpu,program,ffe21e,78,50,ff
+
+megadriv,dragnrev:	; Dragon's Revenge (Japan)
+@:maincpu,program,ffe21e,78,50,ff
+
+;Gods (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,godsu:	; Gods (USA)
+@:maincpu,program,ff1176,c8,5d,00
+
+;Gynoug / Wings of Wor (Genesis/Megadrive) by Pipmick @ CoinOPS
+genesis,gynoug:	; Gynoug (Europe)
+@:maincpu,program,fffe00,e,53,00
+
+megadriv,gynoug:	; Gynoug (Japan)
+@:maincpu,program,fffe00,e,53,00
+
+
+
 
 
 
@@ -19225,6 +19342,7 @@ genesis,shinobi3u:
 
 ;genesis, Revenge of Shinobi by Pipmick & inigomontoya @ CoinOPS
 genesis,supshin:
+megadriv,supshin:
 @delay=1.5
 @:maincpu,program,ffff14,4,00,00
 
@@ -19387,3 +19505,379 @@ tektagt:
 gaxeduel:
 @delay=2
 @:maincpu,program,2fa974,40,53,41
+
+genesis,altbeast:	; Altered Beast (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,fffe00,4,00,00
+
+genesis,marble:	; Marble Madness (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ffae36,78,4d,10
+
+megadriv,marble:	; Marble Madness (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ffae36,78,4d,10
+
+genesis,gauntlt4:	; Gauntlet IV (Europe, USA, 199309) by Pipmick @ CoinOPS
+@:maincpu,program,ffe9bc,140,48,30
+
+megadriv,gauntlt4:	; Gauntlet IV (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ffe9bc,140,48,30
+
+genesis,lotus2:	; Lotus II: RECS (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff09f0,750,20,00
+
+megadriv,lotus2:	; Lotus II (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,ff09f0,750,20,00
+
+genesis,outrun:	; Out Run (Europe, USA, rev. A?) by Pipmick @ CoinOPS
+@:maincpu,program,fffe00,60,01,00
+
+megadriv,outrun:	; Out Run (Europe, USA, rev. A?) by Pipmick @ CoinOPS
+@:maincpu,program,fffe00,60,01,00
+
+genesis,paperbo2:	; Paperboy II (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff47a8,a0,00,ff
+
+megadriv,paperbo2:	; Paperboy II (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff47a8,a0,00,ff
+
+genesis,paperboy:	; Paperboy (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff0000,168,00,20
+
+megadriv,paperboy:	; Paperboy (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff0000,168,00,20
+
+genesis,ristar:	; Ristar (Europe, USA, 199409) by Pipmick @ CoinOPS
+@:maincpu,program,fffe3c,4,00,10
+
+megadriv,ristar:	; Ristar (Europe, USA, 199409) by Pipmick @ CoinOPS
+@:maincpu,program,fffe3c,4,00,10
+
+genesis,roadblst:	; RoadBlasters (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ffda8e,50,44,10
+
+megadriv,roadblst:	; RoadBlasters (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ffda8e,50,44,10
+
+genesis,sharrier:	; Space Harrier II (World) by Pipmick @ CoinOPS
+@:maincpu,program,fffe20,38,00,00
+
+megadriv,sharrier:	; Space Harrier II (World) by Pipmick @ CoinOPS
+@:maincpu,program,fffe20,38,00,00
+
+genesis,robocop3:	; RoboCop 3 (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff62a8,4b,31,ff
+
+megadriv,robocop3:	; RoboCop 3 (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff62a8,4b,31,ff
+
+genesis,wiznliz:	; Wiz'n'Liz - The Frantic Wabbit Wescue (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,ff0110,140,31,31
+
+megadriv,wiznliz:	; Wiz'n'Liz - The Frantic Wabbit Wescue (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,ff0110,140,31,31
+
+genesis,yogibear:	; Yogi Bear's Cartoon Capers (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,ff9f5e,18,30,00
+
+megadriv,yogibear:	; Yogi Bear's Cartoon Capers (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,ff9f5e,18,30,00
+
+genesis,slaughtr:	; Slaughter Sport (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff2c98,32,00,00
+
+megadriv,slaughtr:	; Slaughter Sport (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff2c98,32,00,00
+
+genesis,strider2:	; Strider II (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,ffff60,75,12,00
+
+megadriv,strider2:	; Strider II (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,ffff60,75,12,00
+
+genesis,t2ag:	; T2 - The Arcade Game (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ffff9e,50,53,00
+
+megadriv,t2ag:	; T2 - The Arcade Game (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ffff9e,50,53,00
+
+genesis,tinhead:	; TinHead (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff0410,8c,5a,63
+
+genesis,turrican:	; Turrican (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff0011,3,00,00
+@:maincpu,program,ff03c3,3,00,00
+
+megadriv,turrican:	; Turrican (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff0011,3,00,00
+@:maincpu,program,ff03c3,3,00,00
+
+megadriv,xenon2:	; Xenon 2: Megablast (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,ff020c,96,20,3a
+
+megadriv,zombies:	; Zombies Ate My Neighbors (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fffdfe,dc,02,e8
+
+genesis,toxicc:	; Toxic Crusaders (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff000c,48,4a,05
+
+megadriv,toxicc:	; Toxic Crusaders (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff000c,48,4a,05
+
+megadriv,tmhthh:	; Teenage Mutant Hero Turtles: The Hyperstone Heist (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,fffba0,50,0a,00
+
+genesis,snakernr:	; Snake Rattle n' Roll (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,ff000e,37,4d,00
+
+megadriv,snakernr:	; Snake Rattle n' Roll (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,ff000e,37,4d,00
+
+genesis,spidxmen:	; Spider-Man and X-Men - Arcade's Revenge (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff00db,14,50,00
+@:maincpu,program,ff00f3,14,60,00
+
+megadriv,spidxmen:	; Spider-Man and X-Men - Arcade's Revenge (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff00db,14,50,00
+@:maincpu,program,ff00f3,14,60,00
+
+genesis,ssmart:	; Street Smart (Japan, USA) by Pipmick @ CoinOPS
+@:maincpu,program,fff7b0,50,fe,20
+@:maincpu,program,ff89b1,28,10,00
+
+megadriv,ssmart:	; Street Smart (Japan, USA) by Pipmick @ CoinOPS
+@:maincpu,program,fff7b0,50,fe,20
+@:maincpu,program,ff89b1,28,10,00
+
+megadriv,ssf2:	; Super Street Fighter II - The New Challengers (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,ff2000,37,20,4e
+
+genesis,rampart:	; Rampart (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ffff12,64,20,01
+
+megadriv,rampart:	; Rampart (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ffff12,64,20,01
+
+genesis,ssmashtv:	; Super Smash TV (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff0000,50,5a,00
+
+megadriv,ssmashtv:	; Super Smash TV (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff0000,50,5a,00
+
+genesis,steeltal:	; Steel Talons (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ffed1a,50,44,48
+
+megadriv,steeltal:	; Steel Talons (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ffed1a,50,44,48
+
+megadriv,ssriders:	; Sunset Riders (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,fffb40,50,00,00
+
+genesis,stblade:	; Super Thunder Blade (World) by Pipmick @ CoinOPS
+@:maincpu,program,fffe20,28,00,00
+
+megadriv,stblade:	; Super Thunder Blade (World) by Pipmick @ CoinOPS
+@:maincpu,program,fffe20,28,00,00
+
+genesis,mspacman:	; Ms. Pac-Man (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff10f4,4,00,00
+
+megadriv,mspacman:	; Ms. Pac-Man (Europe, USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff10f4,4,00,00
+
+genesis,pacmania:	; Pac-Mania by Pipmick @ CoinOPS
+@:maincpu,program,ff0044,a0,00,00
+
+megadriv,pacmania:	; Pac-Mania by Pipmick @ CoinOPS
+@:maincpu,program,ff0044,a0,00,00
+
+megadriv,rangerx:	; Ranger-X by Pipmick @ CoinOPS
+@:maincpu,program,fffe0c,4,00,00
+
+genesis,raiden:	; Raiden Trad by Pipmick @ CoinOPS
+@:maincpu,program,ffc0b4,4,00,00
+
+megadriv,raiden:	; Raiden Trad by Pipmick @ CoinOPS
+@:maincpu,program,ffc0b4,4,00,00
+
+genesis,rambo3:	; Rambo III (World, rev. A) by Pipmick @ CoinOPS
+@:maincpu,program,fffe00,3,00,00
+
+megadriv,rambo3:	; Rambo III (World, rev. A) by Pipmick @ CoinOPS
+@:maincpu,program,fffe00,3,00,00
+
+genesis,rastan2:	; Rastan Saga II (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff0dd0,2,00,00
+
+megadriv,rastan2:	; Rastan Saga II (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff0dd0,2,00,00
+
+genesis,shdancer:	; Shadow Dancer - The Secret of Shinobi (World) by Pipmick @ CoinOPS
+@:maincpu,program,ff0ccc,4,00,00
+
+megadriv,shdancer:	; Shadow Dancer - The Secret of Shinobi (World) by Pipmick @ CoinOPS
+@:maincpu,program,ff0ccc,4,00,00
+
+genesis,rthun2:	; Rolling Thunder 2 (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,fffd08,4,00,00
+
+megadriv,rthun2:	; Rolling Thunder 2 (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,fffd08,4,00,00
+
+genesis,pga3:	; PGA Tour Golf III (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fff1be,ac8,00,00
+
+megadriv,pga3:	; PGA Tour Golf III (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fff1be,ac8,00,00
+
+genesis,pgaeuro:	; PGA European Tour (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,fff2ec,9d8,00,00
+
+megadriv,pgaeuro:	; PGA European Tour (Europe) by Pipmick @ CoinOPS
+@:maincpu,program,fff2ec,9d8,00,00
+
+genesis,soldeace:	; Soldier Deace by Pipmick @ CoinOPS
+@:maincpu,program,ff9e7a,4,00,00
+
+megadriv,soldeace:	; Soldier Deace by Pipmick @ CoinOPS
+@:maincpu,program,ff9e7a,4,00,00
+
+genesis,pga:	; PGA Tour Golf (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fff12c,a50,00,00
+
+megadriv,pga:	; PGA Tour Golf (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fff12c,a50,00,00
+
+genesis,pga2:	; PGA Tour Golf II (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fff316,9d8,00,00
+
+megadriv,pga2:	; PGA Tour Golf II (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fff316,9d8,00,00
+genesis,strider:	; Strider (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff9cbe,4,00,00
+
+megadriv,strider:	; Strider (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,ff9cbe,4,00,00
+
+genesis,viewpoin:	; View Point (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff31c4,4,00,00
+
+megadriv,viewpoin:	; View Point (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,ff31c4,4,00,00
+
+genesis,smgpa:	; Super Monaco GP (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fffd90,90,00,00
+
+megadriv,smgpa:	; Super Monaco GP (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,fffd90,90,00,00
+
+genesis,trampter:	; Trampoline Terror (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fff100,4,00,00
+
+megadriv,trampter:	; Trampoline Terror (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,fff100,4,00,00
+
+genesis,troubsht:	; Trouble Shooter (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fffe24,2,00,00
+
+megadriv,troubsht:	; Trouble Shooter (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,fffe24,2,00,00
+
+genesis,twinhawk:	; Twin Hawk (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff002e,2,00,00
+
+megadriv,twinhawk:	; Twin Hawk (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,ff002e,2,00,00
+
+
+
+genesis,twocrude:	; Two Crude Dudes (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fffe02,2,00,00
+
+megadriv,twocrude:	; Two Crude Dudes (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,fffe02,2,00,00
+
+genesis,ultqix:	; Ultimate Qix (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff17a8,4,00,00
+
+megadriv,ultqix:	; Ultimate Qix (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,ff17a8,4,00,00
+
+genesis,univsold:	; Universal Soldier (USA) by Pipmick @ CoinOPS
+@:maincpu,program,ff1332,4,00,00
+
+megadriv,univsold:	; Universal Soldier (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,ff1332,4,00,00
+
+genesis,wingswor:	; Wings of Wor (USA) by Pipmick @ CoinOPS
+@:maincpu,program,fffe00,e,53,00
+
+megadriv,wingswor:	; Wings of Wor (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,fffe00,e,53,00
+
+megadriv,drrobotn:	; Dr. Robotnik Mean Bean Machine (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,fffc00,a0,61,6f
+
+megadriv,worms:	; Worms (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,ff01d4,f0,47,00
+
+genesis,zerowing:	; Zero Wing (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,ff00ca,4,00,50
+
+megadriv,zerowing:	; Zero Wing (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,ff00ca,4,00,50
+
+megadriv,aliensol:	; Alien Soldier (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,ffff2c,4,00,00
+
+megadriv,mickmack:	; Mick and Mack Global Gladiators (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,ff9d7e,4,00,00
+
+genesis,midres:	; Midnight Resistance (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,fffe0c,50,00,00
+
+megadriv,midres:	; Midnight Resistance (Euro) by Pipmick @ CoinOPS
+@:maincpu,program,fffe0c,50,00,00
+
+genesis,mk:	; Mortal Kombat by Pipmick @ CoinOPS
+@:maincpu,program,ffff0c,48,42,00
+
+megadriv,mk:	; Mortal Kombat by Pipmick @ CoinOPS
+@:maincpu,program,ffff0c,48,42,00
+
+genesis,arrowp:	; Arrow Flash by Pipmick @ CoinOPS
+@:maincpu,program,ffc008,4,00,00
+
+megadriv,arrowp:	; Arrow Flash by Pipmick @ CoinOPS
+@:maincpu,program,ffc008,4,00,00
+
+megadriv,eswat:	; E-SWAT: City Under Siege by Pipmick @ CoinOPS
+@:maincpu,program,ffff04,4,00,00
+
+megadriv,coolspot:	; Cool Spot by Pipmick @ CoinOPS
+@:maincpu,program,ff0050,4,00,00
+
+genesis,eswat:	; E-SWAT: City Under Siege by Pipmick @ CoinOPS
+@:maincpu,program,ffff04,4,00,00
+
+genesis,insectx:	; Insector X by Pipmick @ CoinOPS
+@:maincpu,program,ff7ff4,4,00,00
+
+megadriv,insectx:	; Insector X by Pipmick @ CoinOPS
+@:maincpu,program,ff7ff4,4,00,00
+
+genesis,mysticf:	; Mystical Fighter by Pipmick @ CoinOPS
+@:maincpu,program,ffffe0,4,00,00
+
+megadriv,mysticf:	; Mystical Fighter by Pipmick @ CoinOPS
+@:maincpu,program,ffffe0,4,00,00
+
+genesis,fireshrk:	; Fire Shark by Pipmick @ CoinOPS
+@:maincpu,program,ff004c,4,00,50
+
+megadriv,fireshrk:	; Fire Shark by Pipmick @ CoinOPS
+@:maincpu,program,ff004c,4,00,50
+
+genesis,mazinsaga:	; Mazin Saga Mutant Fighter by Pipmick @ CoinOPS
+@:maincpu,program,fff54e,9,20,30
+
+megadriv,mazinsaga:	; Mazin Saga Mutant Fighter by Pipmick @ CoinOPS
+@:maincpu,program,fff54e,9,20,30
