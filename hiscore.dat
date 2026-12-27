@@ -19881,3 +19881,21 @@ genesis,mazinsaga:	; Mazin Saga Mutant Fighter by Pipmick @ CoinOPS
 
 megadriv,mazinsaga:	; Mazin Saga Mutant Fighter by Pipmick @ CoinOPS
 @:maincpu,program,fff54e,9,20,30
+
+genesis,hellfire:	; Hellfire by Pipmick @ CoinOPS
+@:maincpu,program,ff002a,4,00,00
+
+megadriv,hellfire:	; Hellfire by Pipmick @ CoinOPS
+@:maincpu,program,ff002a,4,00,00
+
+genesis,gaiares:	; Gaiares by Pipmick @ CoinOPS
+@:maincpu,program,ffffe0,4,00,10
+
+megadriv,gaiares:	; Gaiares by Pipmick @ CoinOPS
+@:maincpu,program,ffffe0,4,00,10
+
+genesis,mazinsagu:	; Mazin Saga Mutant Fighter by Pipmick @ CoinOPS
+@:maincpu,program,fff54e,9,20,30
+
+megadriv,mazinwar:	; Mazin Wars by Pipmick @ CoinOPS
+@:maincpu,program,fff54e,9,20,30
