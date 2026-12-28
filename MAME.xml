@@ -25848,4 +25848,49 @@
 		<buttons>6</buttons>
 		<manufacturer>SNES</manufacturer>
 	</game>
+	<game name="genesis_micromc2" index="true">
+		<description>Micro Machines 2 - Turbo Tournament</description>
+		<manufacturer>Codemasters</manufacturer>
+		<year>1994</year>
+		<players>4</players>
+		<mamemachine>genesis</mamemachine>
+		<mamesoftwarelist>megadriv</mamesoftwarelist>
+		<mamesoftware>micromc2</mamesoftware>
+	</game>
+	<game name="genesis_pga" index="true">
+		<description>PGA Tour Golf</description>
+		<manufacturer>Electronic Arts</manufacturer>
+		<year>1991</year>
+		<players>4</players>
+		<mamemachine>genesis</mamemachine>
+		<mamesoftwarelist>megadriv</mamesoftwarelist>
+		<mamesoftware>pga</mamesoftware>
+	</game>
+	<game name="genesis_pga2" index="true">
+		<description>PGA Tour Golf II</description>
+		<manufacturer>Electronic Arts</manufacturer>
+		<year>1992</year>
+		<players>4</players>
+		<mamemachine>genesis</mamemachine>
+		<mamesoftwarelist>megadriv</mamesoftwarelist>
+		<mamesoftware>pga2</mamesoftware>
+	</game>
+	<game name="genesis_pga3" index="true">
+		<description>PGA Tour Golf III</description>
+		<manufacturer>Electronic Arts</manufacturer>
+		<year>1994</year>
+		<players>4</players>
+		<mamemachine>genesis</mamemachine>
+		<mamesoftwarelist>megadriv</mamesoftwarelist>
+		<mamesoftware>pga3</mamesoftware>
+	</game>
+	<game name="genesis_truxton" index="true">
+		<description>Truxton</description>
+		<manufacturer>Sega</manufacturer>
+		<year>1989</year>
+		<players>2</players>
+		<mamemachine>genesis</mamemachine>
+		<mamesoftwarelist>megadriv</mamesoftwarelist>
+		<mamesoftware>truxton</mamesoftware>
+	</game>
 </menu>
