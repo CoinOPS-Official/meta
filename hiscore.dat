@@ -19387,6 +19387,11 @@ snes,zombiesu:
 @:maincpu,program,7e2064,96,3d,00
 @:maincpu,program,7e20fa,28,56,00
 
+;snes, Pinball Dreams (USA) by Pipmick @ CoinOPS
+snes,pbdreamsu:
+@delay=3
+@:maincpu,program,7e1a13,90,49,00
+
 ;snes, Super Turrican (USA) by Pipmick & inigomontoya @ CoinOPS (saves last play only)
 snes,sturricu:
 @delay=2
