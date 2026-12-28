@@ -25036,6 +25036,19 @@
 		<mamesoftwarelist>megadriv</mamesoftwarelist>
 		<mamesoftware>vecman</mamesoftware>
 	</game>
+	<game name="megadriv_vecman" image="'">
+		<description>Vectorman</description>
+		<manufacturer>SEGA</manufacturer>
+		<iscoredid>82348,82349,82350</iscoredid>
+		<iscoredtype>descending</iscoredtype>
+		<ctrltype>8  way</ctrltype>
+		<buttons>3</buttons>
+		<year>1995</year>
+		<players>1</players>
+		<mamemachine>megadriv</mamemachine>
+		<mamesoftwarelist>megadriv</mamesoftwarelist>
+		<mamesoftware>vecman</mamesoftware>
+	</game>
 	<game name="genesis_xenocris" image="'">
 		<description>Xenocrisis</description>
 		<manufacturer>Genesis</manufacturer>
@@ -25892,5 +25905,50 @@
 		<mamemachine>genesis</mamemachine>
 		<mamesoftwarelist>megadriv</mamesoftwarelist>
 		<mamesoftware>truxton</mamesoftware>
+	</game>
+	<game name="genesis_fantdizz" index="true">
+		<description>Fantastic Dizzy</description>
+		<manufacturer>Codemasters</manufacturer>
+		<year>1993</year>
+		<players>1</players>
+		<mamemachine>genesis</mamemachine>
+		<mamesoftwarelist>megadriv</mamesoftwarelist>
+		<mamesoftware>fantdizz</mamesoftware>
+	</game>
+	<game name="megadriv_fantdizz" index="true">
+		<description>Fantastic Dizzy</description>
+		<manufacturer>Codemasters</manufacturer>
+		<year>1993</year>
+		<players>1</players>
+		<mamemachine>megadriv</mamemachine>
+		<mamesoftwarelist>megadriv</mamesoftwarelist>
+		<mamesoftware>fantdizz</mamesoftware>
+	</game>
+	<game name="megadriv_megaturr" index="true">
+		<description>Mega Turrican</description>
+		<manufacturer>Sony Imagesoft</manufacturer>
+		<year>1994</year>
+		<players>1</players>
+		<mamemachine>megadriv</mamemachine>
+		<mamesoftwarelist>megadriv</mamesoftwarelist>
+		<mamesoftware>megaturr</mamesoftware>
+	</game>
+	<game name="genesis_musha" index="true">
+		<description>M.U.S.H.A.</description>
+		<manufacturer>Seismic</manufacturer>
+		<year>1990</year>
+		<players>1</players>
+		<mamemachine>genesis</mamemachine>
+		<mamesoftwarelist>megadriv</mamesoftwarelist>
+		<mamesoftware>musha</mamesoftware>
+	</game>
+	<game name="megadriv_musha" index="true">
+		<description>M.U.S.H.A.</description>
+		<manufacturer>Seismic</manufacturer>
+		<year>1990</year>
+		<players>1</players>
+		<mamemachine>megadriv</mamemachine>
+		<mamesoftwarelist>megadriv</mamesoftwarelist>
+		<mamesoftware>musha</mamesoftware>
 	</game>
 </menu>
