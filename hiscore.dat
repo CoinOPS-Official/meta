@@ -12428,6 +12428,29 @@ megadriv,truxton:
 @delay=1
 @:maincpu,program,ffc000,56,a5,5a
 
+;Fantastic Dizzy (Mega Drive/Genesis) by Pipmick @ CoinOPS - synthetic TOP 10
+genesis,fantdizz:	; Fantastic Dizzy (Europe, USA)
+megadriv,fantdizz:
+@delay=1
+@:maincpu,program,ffc400,56,a5,5a
+
+;Mega Turrican (Mega Drive) by Pipmick @ CoinOPS - synthetic TOP 10
+megadriv,megaturr:	; Mega Turrican (Europe)
+@delay=1
+@:maincpu,program,ff8a00,56,a5,5a
+
+;M.U.S.H.A. (Genesis/Mega Drive) by Pipmick @ CoinOPS - synthetic TOP 10
+genesis,musha:	; M.U.S.H.A. (USA)
+megadriv,musha:
+@delay=1
+@:maincpu,program,ffa800,56,a5,5a
+
+;Vectorman (Genesis/Mega Drive) by Pipmick @ CoinOPS - synthetic TOP 10
+genesis,vecman:	; Vectorman (USA)
+megadriv,vecman:
+@delay=1
+@:maincpu,program,ffe864,56,a5,5a
+
 ;Virtua Fighter 2 (Genesis/Megadrive) by Pipmick @ CoinOPS
 genesis,vf2:	; Virtua Fighter 2
 megadriv,vf2:
