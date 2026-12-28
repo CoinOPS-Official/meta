@@ -18,6 +18,10 @@ local=hi2txt/hi2txt_defaults.zip
 url=https://raw.githubusercontent.com/CoinOPS-Official/meta/refs/heads/main/hiscore.dat
 local=emulators/mame/plugins/hiscore/hiscore.dat
 
+# MAME.xml in meta folder
+url=https://raw.githubusercontent.com/CoinOPS-Official/meta/refs/heads/main/MAME.xml
+local=meta/hyperlist/MAME.xml
+
 # Payload update
 url=https://raw.githubusercontent.com/CoinOPS-Official/meta/refs/heads/main/payload.txt
 local=payload.txt
