@@ -19392,6 +19392,16 @@ snes,pbdreamsu:
 @delay=3
 @:maincpu,program,7e1a13,90,49,00
 
+;snes, Pocky & Rocky (USA) by Pipmick @ CoinOPS - synthetic TOP 10
+snes,pockyu:
+@delay=1
+@:maincpu,program,7e7000,56,a5,5a
+
+;snes, Pocky & Rocky 2 (USA) by Pipmick @ CoinOPS - synthetic TOP 10
+snes,pocky2u:
+@delay=1
+@:maincpu,program,7e7900,56,a5,5a
+
 ;snes, Super Turrican (USA) by Pipmick & inigomontoya @ CoinOPS (saves last play only)
 snes,sturricu:
 @delay=2
