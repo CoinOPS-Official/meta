@@ -25424,6 +25424,18 @@
 		<mamesoftwarelist>snes</mamesoftwarelist>
 		<mamesoftware>ninjawaru</mamesoftware>
 	</game>
+	<game name="snes_pbdreamsu" image="'">
+		<description>Pinball Dreams</description>
+		<manufacturer>SNES</manufacturer>
+		<iscoredid/>
+		<iscoredtype>descending</iscoredtype>
+		<year>1992</year>
+		<players>4</players>
+		<buttons>6</buttons>
+		<mamemachine>snes</mamemachine>
+		<mamesoftwarelist>snes</mamesoftwarelist>
+		<mamesoftware>pbdreamsu</mamesoftware>
+	</game>
 	<game name="snes_pilotwinu" image="'">
 		<description>Pilotwings</description>
 		<manufacturer>SNES</manufacturer>
