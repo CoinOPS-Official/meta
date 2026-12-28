@@ -12422,6 +12422,11 @@ megadriv,tf4:	; Thunder Force IV (Europe), Lightening Force (USA)
 genesis,trgearth:	; Target Earth (USA)
 megadriv,trgearth:
 @:maincpu,program,fffff8,4,00,00
+;Truxton / Tatsujin (Genesis/Megadrive) by Pipmick @ CoinOPS - synthetic TOP 10
+genesis,truxton:	; Truxton (Europe, USA) ~ Tatsujin (Japan)
+megadriv,truxton:
+@delay=1
+@:maincpu,program,ffc000,56,a5,5a
 
 ;Virtua Fighter 2 (Genesis/Megadrive) by Pipmick @ CoinOPS
 genesis,vf2:	; Virtua Fighter 2
@@ -19394,7 +19399,7 @@ snes,ninjawaru:
 ;snes, Batman Returns (USA) by Pipmick & inigomontoya @ CoinOPS
 snes,batmanrnu:
 @delay=1
-@:maincpu,program,7e3400,2e,a5,5a
+@:maincpu,program,7e3500,56,a5,5a
 
 ;snes, Wild Guns (USA) by Pipmick & inigomontoya @ CoinOPS
 snes,wildgunsu:
@@ -19479,11 +19484,11 @@ gauntleg:
 
 shadowld:
 @delay=1
-@:subcpu,program,4b80,2e,a5,5a
+@:subcpu,program,4b80,56,a5,5a
 
 xenophob:
 @delay=1
-@:maincpu,program,63a00,2e,a5,5a
+@:maincpu,program,63a00,56,a5,5a
 
 soulclbr:
 @:maincpu,program,803d04f9,167,a0,00
