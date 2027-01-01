@@ -24756,7 +24756,7 @@
 		<iscoredid></iscoredid>
 		<iscoredtype>descending</iscoredtype>
 		<year>1994</year>
-		<players>1</players>
+		<players>2</players>
 		<buttons>3</buttons>
 		<mamemachine>genesis</mamemachine>
 		<mamesoftwarelist>megadriv</mamesoftwarelist>
@@ -24855,7 +24855,7 @@
 		<iscoredid>55433,55434,55435,55436</iscoredid>
 		<iscoredtype>descending</iscoredtype>
 		<year>1993</year>
-		<players>1</players>
+		<players>2</players>
 		<buttons>3</buttons>
 		<mamemachine>genesis</mamemachine>
 		<mamesoftwarelist>megadriv</mamesoftwarelist>
@@ -25117,7 +25117,7 @@
 		<iscoredid/>
 		<iscoredtype>descending</iscoredtype>
 		<year>1992</year>
-		<players>1</players>
+		<players>2</players>
 		<buttons>6</buttons>
 		<mamemachine>snes</mamemachine>
 		<mamesoftwarelist>snes</mamesoftwarelist>
@@ -25407,7 +25407,7 @@
 		<ctrltype>8  way</ctrltype>
 		<buttons>6</buttons>
 		<year>1991</year>
-		<players>1</players>
+		<players>2</players>
 		<mamemachine>snes</mamemachine>
 		<mamesoftwarelist>snes</mamesoftwarelist>
 		<mamesoftware>mystninju</mamesoftware>
@@ -25418,7 +25418,7 @@
 		<iscoredid>55644,55645</iscoredid>
 		<iscoredtype>descending</iscoredtype>
 		<year>1994</year>
-		<players>2</players>
+		<players>1</players>
 		<buttons>6</buttons>
 		<mamemachine>snes</mamemachine>
 		<mamesoftwarelist>snes</mamesoftwarelist>
@@ -25435,6 +25435,18 @@
 		<mamemachine>snes</mamemachine>
 		<mamesoftwarelist>snes</mamesoftwarelist>
 		<mamesoftware>pbdreamsu</mamesoftware>
+	</game>
+	<game name="snes_pbfantu" image="'">
+		<description>Pinball Fantasies</description>
+		<manufacturer>SNES</manufacturer>
+		<iscoredid/>
+		<iscoredtype>descending</iscoredtype>
+		<year>1993</year>
+		<players>4</players>
+		<buttons>6</buttons>
+		<mamemachine>snes</mamemachine>
+		<mamesoftwarelist>snes</mamesoftwarelist>
+		<mamesoftware>pbfantu</mamesoftware>
 	</game>
 	<game name="snes_pilotwinu" image="'">
 		<description>Pilotwings</description>
@@ -25962,5 +25974,117 @@
 		<mamemachine>megadriv</mamemachine>
 		<mamesoftwarelist>megadriv</mamesoftwarelist>
 		<mamesoftware>musha</mamesoftware>
+	</game>
+	<game name="Agony">
+		<description>Agony (Amiga)</description>
+		<manufacturer>Psygnosis</manufacturer>
+		<year>1992</year>
+		<players>1</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>1</buttons>
+	</game>
+	<game name="BattleSquadron_Amiga">
+		<description>Battle Squadron (Amiga)</description>
+		<manufacturer>Innerprise Software</manufacturer>
+		<year>1989</year>
+		<players>2</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>1</buttons>
+	</game>
+	<game name="SWIV_Amiga">
+		<description>SWIV (Amiga)</description>
+		<manufacturer>The Sales Curve</manufacturer>
+		<year>1991</year>
+		<players>2</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>1</buttons>
+	</game>
+	<game name="Super Twintris_Amiga">
+		<description>Super Twintris (Amiga)</description>
+		<manufacturer>Svein Berge</manufacturer>
+		<year>1991</year>
+		<players>2</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>1</buttons>
+	</game>
+	<game name="Gods_Amiga">
+		<description>Gods (Amiga)</description>
+		<manufacturer>The Bitmap Brothers</manufacturer>
+		<year>1991</year>
+		<players>1</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>1</buttons>
+	</game>
+	<game name="IK+">
+		<description>IK+ (Amiga)</description>
+		<manufacturer>System 3</manufacturer>
+		<year>1988</year>
+		<players>2</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>1</buttons>
+	</game>
+	<game name="PinballDreams">
+		<description>Pinball Dreams (Amiga)</description>
+		<manufacturer>21st Century Entertainment</manufacturer>
+		<year>1992</year>
+		<players>8</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>2</buttons>
+	</game>
+	<game name="PinballFantasies">
+		<description>Pinball Fantasies (Amiga)</description>
+		<manufacturer>21st Century Entertainment</manufacturer>
+		<year>1992</year>
+		<players>8</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>2</buttons>
+	</game>
+	<game name="Pinball Illusions (AGA)_Amiga">
+		<description>Pinball Illusions (Amiga AGA)</description>
+		<manufacturer>21st Century Entertainment</manufacturer>
+		<year>1995</year>
+		<players>8</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>2</buttons>
+	</game>
+	<game name="ProjectXSE">
+		<description>Project-X SE (Amiga)</description>
+		<manufacturer>Team17</manufacturer>
+		<year>1993</year>
+		<players>2</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>2</buttons>
+	</game>
+	<game name="Turrican">
+		<description>Turrican (Amiga)</description>
+		<manufacturer>Rainbow Arts</manufacturer>
+		<year>1990</year>
+		<players>1</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>1</buttons>
+	</game>
+	<game name="Turrican2">
+		<description>Turrican II - The Final Fight (Amiga)</description>
+		<manufacturer>Rainbow Arts</manufacturer>
+		<year>1991</year>
+		<players>1</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>1</buttons>
+	</game>
+	<game name="Turrican3">
+		<description>Turrican 3 (Amiga)</description>
+		<manufacturer>Factor 5</manufacturer>
+		<year>1993</year>
+		<players>1</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>1</buttons>
+	</game>
+	<game name="BarbarianPalace">
+		<description>Barbarian - The Ultimate Warrior (Amiga)</description>
+		<manufacturer>Palace Software</manufacturer>
+		<year>1988</year>
+		<players>1</players>
+		<ctrltype>8  way</ctrltype>
+		<buttons>1</buttons>
 	</game>
 </menu>
